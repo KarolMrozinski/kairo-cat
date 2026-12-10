@@ -223,6 +223,17 @@ under any patent, patent application, utility model, or trade secret owned or
 controlled by the Author. All rights not expressly granted are reserved by the
 Author.
 
+THIRD-PARTY DEPENDENCIES, RUNTIMES & TRADEMARKS: The Software may be built
+upon, interface with, or declare dependencies on external programming
+languages, compilers, runtimes, frameworks, libraries, APIs, or third-party
+software ecosystems. This License governs solely the Author's original code
+and materials contained in this repository and does not alter, supersede, or
+claim ownership over any third-party components, which remain subject to
+their respective original licenses. Any references to external technologies or
+interoperable platforms in documentation or repository metadata are strictly
+descriptive, and all third-party trademarks remain the property of their
+respective owners.
+
 10. EXCLUSIVE GOVERNING LAW, JURISDICTION, NO WAIVER & SURVIVAL
 
 This License and any non-contractual obligations arising out of or in
